@@ -1,0 +1,3 @@
+lxml>=4.9
+thefuzz[speedup]>=0.22
+PyYAML>=6.0
